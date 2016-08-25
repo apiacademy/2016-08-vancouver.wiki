@@ -6,13 +6,13 @@
 3. API Versioning
 4. API Security
   5. API Security I (Threats) 
-  6. API Security II (Stack)- Mat Keller
+  6. API Security II (Stack)
   7. API Security III (Tokens)
 8. API Strategy
 
 ## Presentation Schedule
 
-* 11.45-11.50 ...
+* 11.45-11.50 Mat Keller
 * 11.50-11.55 Alex Wilson
 * 11.55-12.00 ...
 * 12.00-12.05 ...
