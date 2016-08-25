@@ -5,7 +5,7 @@
 2. API Styles
 3. API Versioning
 4. API Security
-  5. API Security I (Threats)
+  5. API Security I (Threats) - Mat Keller
   6. API Security II (Stack)
   7. API Security III (Tokens)
 8. API Strategy
