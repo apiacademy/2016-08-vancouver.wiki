@@ -17,7 +17,7 @@
 * 11.55-12.00 Aric Day
 * 12.00-12.05 Paul Sleet
 * 12.05-12.10 Mat Keller
-* 12.10-12.15 ...
+* 12.10-12.15 Chris Tillie
 * 12.15-12.20 Rob Wilson
 * 12.20-12.25 ...
 * 12.25-12.30 Julio Carvalho
