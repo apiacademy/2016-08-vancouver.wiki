@@ -1,14 +1,14 @@
 ## Welcome to the 2016-08-vancouver wiki!
 
 ## Modules
-* Introduction to APIs
-* API Styles
-* API Versioning
-* API Security
-  * API Security I (Threats)
-  * API Security II (Stack)
-  * API Security III (Tokens)
-* API Strategy
+1 Introduction to APIs
+2 API Styles
+3 API Versioning
+4 API Security
+  5 API Security I (Threats)
+  6 API Security II (Stack)
+  7 API Security III (Tokens)
+8 API Strategy
 
 ## Presentation Schedule
 
