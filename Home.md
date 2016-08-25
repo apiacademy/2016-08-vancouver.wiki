@@ -4,9 +4,10 @@
 * Introduction to APIs
 * API Styles
 * API Versioning
-* API Security I (Threats)
-* API Security II (Stack)
-* API Security III (Tokens)
+* API Security
+  * API Security I (Threats)
+  * API Security II (Stack)
+  * API Security III (Tokens)
 * API Strategy
 
 ## Presentation Schedule
